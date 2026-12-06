@@ -1,14 +1,12 @@
 {
-  "version": "1.11.0",
-  "build": 16,
+  "version": "1.11.1",
+  "build": 17,
   "channel": "stable",
   "publishedAt": "2026-12-06",
   "notes": [
-    "新增账号密码登录、姓名密码登录、记住账号密码与自动登录",
-    "角色人员按登录账号权限切换：管理员可切换全部角色，普通账号只能使用本人身份",
-    "角色人员支持添加、修改、设置、密码重置与自动角色识别，人员管理仅管理员可操作",
-    "教师角色工作台、班级学情、备课、错题讲评、发布作业、班级周报、家校沟通保持完整",
-    "保留 1.10.0 的软件在线升级、设备自动识别与三端布局能力"
+    "界面字体改用设备原生字体：iPhone 苹方/SF Pro，Android 思源黑体，Windows 微软雅黑",
+    "保持账号登录、按权限切换角色、管理员全部角色与教师工作台能力",
+    "保持三端布局、在线升级与设备自动识别"
   ],
   "platforms": {
     "web": {
@@ -16,24 +14,24 @@
       "strategy": "reload"
     },
     "windows": {
-      "url": "https://aka.doubaocdn.com/s/v46G7T3Bt1",
-      "filename": "智学图谱-Windows-1.11.0.exe",
-      "size": 74601386,
-      "sha256": "0291bb52407fca728a12acffef1904ef045fce0bd2e67d1f69532be530b7ec56",
+      "url": "https://aka.doubaocdn.com/s/Ua39t9B6Tx",
+      "filename": "智学图谱-Windows-1.11.1.exe",
+      "size": 74601161,
+      "sha256": "6cad01db8353481850e26f4fe64f7bd18426e9b3d90c0b48bd34dd713908c0e8",
       "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
     },
     "android": {
-      "url": "https://aka.doubaocdn.com/s/fPs3VEmPYB",
-      "filename": "智学图谱-华为平板-1.11.0.apk",
-      "size": 6452429,
-      "sha256": "11fb6cb7d7e1318950377a72a7de7b0dc6eb69c59a55d0d5a7e48876fbbade4a",
+      "url": "https://aka.doubaocdn.com/s/0O7MLb0npv",
+      "filename": "智学图谱-华为平板-1.11.1.apk",
+      "size": 6452544,
+      "sha256": "7b643ce2c36f75d1efd597308b9b8d6813bbbd9cbe3b3d77acc41765b45dcd67",
       "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。"
     },
     "ios": {
-      "url": "https://aka.doubaocdn.com/s/RjrP4BPCl5",
-      "filename": "智学图谱-iPhone-未签名-1.11.0.ipa",
-      "size": 4127845,
-      "sha256": "b8d775bc2b0f1baa2379aadd0b6728b08f5523c3b7d2ff3b97e82b9f06161828",
+      "url": "https://aka.doubaocdn.com/s/pvoGxwmknI",
+      "filename": "智学图谱-iPhone-未签名-1.11.1.ipa",
+      "size": 4128091,
+      "sha256": "8fd8f50a8305d8d0bdaff67d8979e3b211b25aba4326f23485ba4960850d1946",
       "install": "manual",
       "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。"
     }
