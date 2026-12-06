@@ -1,13 +1,13 @@
 {
-  "version": "1.11.5",
-  "build": 21,
+  "version": "1.11.6",
+  "build": 22,
   "channel": "stable",
   "publishedAt": "2026-12-07",
   "notes": [
-    "主流手机与平板自动适配：iPhone 16 竖屏/横屏、华为 600–1440px 平板逐项调整",
-    "iPhone 16 横屏登录页压缩留白，主要表单首屏可见；登录后仍默认展开左侧工作台",
-    "华为 600–767px 小平板改用 94px 固定导航轨，不再落回手机抽屉和底部 Tab",
-    "原生 iPhone 登录页增加灵动岛/状态栏安全区，保留 1.11.4 的全部角色切换账号"
+    "内容被捏合、双击或系统字体放大后，双击内容区空白处恢复 100% 显示",
+    "切换左侧工作台栏目、底部 Tab 或进入其他页面时自动恢复 100% 并回到页面顶部",
+    "iOS WKWebView 与 Android WebView 增加原生缩放复位桥，系统字体放大也能恢复",
+    "保留 1.11.5 的 iPhone 16 与华为平板显示适配、1.11.4 的全部角色切换账号"
   ],
   "platforms": {
     "web": {
@@ -15,24 +15,24 @@
       "strategy": "reload"
     },
     "windows": {
-      "url": "https://aka.doubaocdn.com/s/gqwIWeYKrS",
-      "filename": "智学图谱-Windows-1.11.5.exe",
-      "size": 74601764,
-      "sha256": "70f7c3f1ba0843fdff76087015416b8517de26978e833c27235c2fafc13eae39",
+      "url": "https://aka.doubaocdn.com/s/mdzw3kzEVs",
+      "filename": "智学图谱-Windows-1.11.6.exe",
+      "size": 74603452,
+      "sha256": "43b32c24b8780529acd75582f4b26173c5df8385807552d5904fbf34b0293ce9",
       "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
     },
     "android": {
-      "url": "https://aka.doubaocdn.com/s/bj3Vef6NJh",
-      "filename": "智学图谱-华为平板-1.11.5.apk",
-      "size": 6453247,
-      "sha256": "1f2e90ed0cc260702fb312da97ad275a077ab8c0ccc3fe9fbb27d0113424bb7b",
+      "url": "https://aka.doubaocdn.com/s/yTi82fAYjU",
+      "filename": "智学图谱-华为平板-1.11.6.apk",
+      "size": 6454884,
+      "sha256": "b88150f4110196f090a9c7cbd7640ce5acb0dbe4141b63c7377b3aa343d2a3ba",
       "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。"
     },
     "ios": {
-      "url": "https://aka.doubaocdn.com/s/5gGHqtcyTP",
-      "filename": "智学图谱-iPhone-未签名-1.11.5.ipa",
-      "size": 4128750,
-      "sha256": "b913fa8cc5a6a656f756a445f00a30877bfe0597e82cdf07f69b88892e96820f",
+      "url": "https://aka.doubaocdn.com/s/4cuKzXs2SV",
+      "filename": "智学图谱-iPhone-未签名-1.11.6.ipa",
+      "size": 4133480,
+      "sha256": "a4e07c9a7444eb2882ed54e38daf085b252e9db29695f8f3748bb07642dcc106",
       "install": "manual",
       "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。"
     }
