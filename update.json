@@ -1,0 +1,41 @@
+{
+  "version": "1.9.0",
+  "build": 14,
+  "channel": "stable",
+  "publishedAt": "2026-12-06",
+  "notes": [
+    "新增软件在线升级：启动自动检查、手动检查、版本说明与下载进度",
+    "Windows 便携版支持下载新 EXE、校验后替换并自动重启",
+    "Android / 华为平板支持应用内下载 APK、SHA-256 校验后调用系统安装器",
+    "iOS 未签名测试包保留手动重签说明，已上架时可配置 App Store 地址",
+    "设备自动识别、三端布局、字号、安全区与 1.8.0 保持一致"
+  ],
+  "platforms": {
+    "web": {
+      "url": "https://4mkmv7ns8r092.doubao.link/app/app_17kd7a3yzxu",
+      "strategy": "reload"
+    },
+    "windows": {
+      "url": "",
+      "filename": "智学图谱-1.9.0-Windows.exe",
+      "size": 0,
+      "sha256": "",
+      "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
+    },
+    "android": {
+      "url": "",
+      "filename": "智学图谱-华为平板-1.9.0.apk",
+      "size": 0,
+      "sha256": "",
+      "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。"
+    },
+    "ios": {
+      "url": "",
+      "filename": "智学图谱-iPhone-未签名-1.9.0.ipa",
+      "size": 0,
+      "sha256": "",
+      "install": "manual",
+      "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。"
+    }
+  }
+}
