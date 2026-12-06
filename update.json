@@ -1,14 +1,14 @@
 {
-  "version": "1.9.0",
-  "build": 14,
+  "version": "1.10.0",
+  "build": 15,
   "channel": "stable",
   "publishedAt": "2026-12-06",
   "notes": [
-    "新增软件在线升级：启动自动检查、手动检查、版本说明与下载进度",
-    "Windows 便携版支持下载新 EXE、校验后替换并自动重启",
-    "Android / 华为平板支持应用内下载 APK、SHA-256 校验后调用系统安装器",
-    "iOS 未签名测试包保留手动重签说明，已上架时可配置 App Store 地址",
-    "设备自动识别、三端布局、字号、安全区与 1.8.0 保持一致"
+    "新增角色人员：添加、修改、设置、身份识别与自动角色识别",
+    "补齐教师角色内容：教师工作台、班级学情、备课、错题讲评、发布作业、班级周报、家校沟通",
+    "人员数据本机保存，学生/家长仅可查看自己的身份与绑定关系",
+    "保留 1.9.0 的软件在线升级、设备自动识别与三端布局能力",
+    "Windows 便携版 / Android 安装包 / iOS 未签名包同步更新"
   ],
   "platforms": {
     "web": {
@@ -16,24 +16,24 @@
       "strategy": "reload"
     },
     "windows": {
-      "url": "",
-      "filename": "智学图谱-1.9.0-Windows.exe",
-      "size": 0,
-      "sha256": "",
+      "url": "https://aka.doubaocdn.com/s/zNPg2GxSPw",
+      "filename": "智学图谱-Windows-1.10.0.exe",
+      "size": 74597301,
+      "sha256": "d93dbbedd44d3dac826339b6e1f03dc6852d3483c9e75082eb0b40b3d2bdecc0",
       "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
     },
     "android": {
-      "url": "",
-      "filename": "智学图谱-华为平板-1.9.0.apk",
-      "size": 0,
-      "sha256": "",
+      "url": "https://aka.doubaocdn.com/s/0c1HEPg2fS",
+      "filename": "智学图谱-华为平板-1.10.0.apk",
+      "size": 6447194,
+      "sha256": "7fcfa9860d47d2b068fa8f3573c696057e2fc4d9b001898f8533090c82716e5a",
       "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。"
     },
     "ios": {
-      "url": "",
-      "filename": "智学图谱-iPhone-未签名-1.9.0.ipa",
-      "size": 0,
-      "sha256": "",
+      "url": "https://aka.doubaocdn.com/s/2NV7zI5YYR",
+      "filename": "智学图谱-iPhone-未签名-1.10.0.ipa",
+      "size": 4122871,
+      "sha256": "2d7cb20498d566bb6595fd6767f57884a85a20ffd762526365b2f4272d2fad57",
       "install": "manual",
       "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。"
     }
