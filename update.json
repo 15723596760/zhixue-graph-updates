@@ -1,13 +1,15 @@
 {
-  "version": "1.11.6",
-  "build": 22,
+  "version": "1.11.7",
+  "build": 23,
   "channel": "stable",
   "publishedAt": "2026-12-07",
   "notes": [
-    "内容被捏合、双击或系统字体放大后，双击内容区空白处恢复 100% 显示",
-    "切换左侧工作台栏目、底部 Tab 或进入其他页面时自动恢复 100% 并回到页面顶部",
-    "iOS WKWebView 与 Android WebView 增加原生缩放复位桥，系统字体放大也能恢复",
-    "保留 1.11.5 的 iPhone 16 与华为平板显示适配、1.11.4 的全部角色切换账号"
+    "新增家长管控：严格模式下学生打开抖音/小红书外链前需家长授权，且一次授权只放行一次",
+    "家长可修改授权有效期、单次外链上限、当日累计上限、免打扰时段、每日总时长目标和提醒阈值，规则按孩子独立保存",
+    "记录学生离开学习 App 的时长，在家长端汇总今日外链、待授权请求、会话明细和超限/免打扰提醒",
+    "家长拒绝后学生端提供本课微课、同类练习、错题订正等应用内替代内容",
+    "新增系统学习模式引导：小米/Android 未成年人模式、HarmonyOS 健康使用设备、iOS 屏幕使用时间",
+    "保留 1.11.6 的双击/切换栏目恢复 100%，以及 1.11.5 的 iPhone 16 与华为平板适配"
   ],
   "platforms": {
     "web": {
@@ -15,24 +17,24 @@
       "strategy": "reload"
     },
     "windows": {
-      "url": "https://aka.doubaocdn.com/s/mdzw3kzEVs",
-      "filename": "智学图谱-Windows-1.11.6.exe",
-      "size": 74603452,
-      "sha256": "43b32c24b8780529acd75582f4b26173c5df8385807552d5904fbf34b0293ce9",
+      "url": "https://aka.doubaocdn.com/s/vDkT9E9UW1",
+      "filename": "智学图谱-1.11.7-Windows.exe",
+      "size": 74610921,
+      "sha256": "d837a2b04f50b86201259171a52f4bcc1190292337e216d09fefc0f3d9fdc8ce",
       "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
     },
     "android": {
-      "url": "https://aka.doubaocdn.com/s/yTi82fAYjU",
-      "filename": "智学图谱-华为平板-1.11.6.apk",
-      "size": 6454884,
-      "sha256": "b88150f4110196f090a9c7cbd7640ce5acb0dbe4141b63c7377b3aa343d2a3ba",
+      "url": "https://aka.doubaocdn.com/s/svMEOEUFSv",
+      "filename": "智学图谱-华为平板-1.11.7.apk",
+      "size": 6467319,
+      "sha256": "48b6f32616b1c8655dc813ab6b0216cd64716277a35a856297b652fb41d06422",
       "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。"
     },
     "ios": {
-      "url": "https://aka.doubaocdn.com/s/4cuKzXs2SV",
-      "filename": "智学图谱-iPhone-未签名-1.11.6.ipa",
-      "size": 4133480,
-      "sha256": "a4e07c9a7444eb2882ed54e38daf085b252e9db29695f8f3748bb07642dcc106",
+      "url": "https://aka.doubaocdn.com/s/ghSpiWWGdK",
+      "filename": "智学图谱-iPhone-未签名-1.11.7.ipa",
+      "size": 4145899,
+      "sha256": "5b98cf90fffafc8a552cb17014f0fee7195426bac5656cbe6882e78baa92869f",
       "install": "manual",
       "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。"
     }
