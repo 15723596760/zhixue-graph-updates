@@ -1,12 +1,12 @@
 {
-  "version": "1.11.2",
-  "build": 18,
+  "version": "1.11.3",
+  "build": 19,
   "channel": "stable",
   "publishedAt": "2026-12-06",
   "notes": [
-    "左侧工作台导航固定为四个角色共用入口：手机顶部显示“工作台”，平板保留栏目标题，电脑端常驻侧栏",
-    "学生、家长、教师、管理员的原有权限和页面内容不变",
-    "保留 1.11.1 的系统原生字体与账号登录能力"
+    "手机端登录后默认展开左侧“工作台”，学生、家长、教师、管理员均按各自权限显示栏目，可收起后再次打开",
+    "保留 1.11.2 的四角色工作台入口、1.11.1 系统原生字体和账号登录能力",
+    "角色权限与页面内容不变"
   ],
   "platforms": {
     "web": {
@@ -14,24 +14,24 @@
       "strategy": "reload"
     },
     "windows": {
-      "url": "https://aka.doubaocdn.com/s/TYCXqTXwEI",
-      "filename": "智学图谱-Windows-1.11.2.exe",
-      "size": 74601525,
-      "sha256": "b85798e88b33e3191e5dba1e22a915bd4f2bbdfcc3a3777a5c6fdc3477e62c8a",
+      "url": "https://aka.doubaocdn.com/s/gRaftjV95g",
+      "filename": "智学图谱-Windows-1.11.3.exe",
+      "size": 74601401,
+      "sha256": "f5e4669f5dbf13e76701d6f5756d91c98ea1766778c05a4a0bde081a66d06a13",
       "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
     },
     "android": {
-      "url": "https://aka.doubaocdn.com/s/a4uyQMitvp",
-      "filename": "智学图谱-华为平板-1.11.2.apk",
-      "size": 6452633,
-      "sha256": "05960dd65a1e6147498c8f1e10cc98e718699dce9f7b8a61bfba5317cfb1f38c",
+      "url": "https://aka.doubaocdn.com/s/Gh8fcGG8f2",
+      "filename": "智学图谱-华为平板-1.11.3.apk",
+      "size": 6452704,
+      "sha256": "1295a277ac6b2f3247550e22b1a4da1b3b541b7c4d9e13af04e28300af46cf55",
       "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。"
     },
     "ios": {
-      "url": "https://aka.doubaocdn.com/s/YmoI4EQVu7",
-      "filename": "智学图谱-iPhone-未签名-1.11.2.ipa",
-      "size": 4128035,
-      "sha256": "f854f976e9e1946ab831b5205f0487077d8a04f4a72f46f1dd67ecf2d361ddab",
+      "url": "https://aka.doubaocdn.com/s/yqcau8RD5p",
+      "filename": "智学图谱-iPhone-未签名-1.11.3.ipa",
+      "size": 4128121,
+      "sha256": "289007f1ed7dfd3a13f1b2bab21ae01eaedaf869dcd2edf64f3f0a9e39cceed6",
       "install": "manual",
       "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。"
     }
