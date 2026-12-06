@@ -1,12 +1,12 @@
 {
-  "version": "1.11.1",
-  "build": 17,
+  "version": "1.11.2",
+  "build": 18,
   "channel": "stable",
   "publishedAt": "2026-12-06",
   "notes": [
-    "界面字体改用设备原生字体：iPhone 苹方/SF Pro，Android 思源黑体，Windows 微软雅黑",
-    "保持账号登录、按权限切换角色、管理员全部角色与教师工作台能力",
-    "保持三端布局、在线升级与设备自动识别"
+    "左侧工作台导航固定为四个角色共用入口：手机顶部显示“工作台”，平板保留栏目标题，电脑端常驻侧栏",
+    "学生、家长、教师、管理员的原有权限和页面内容不变",
+    "保留 1.11.1 的系统原生字体与账号登录能力"
   ],
   "platforms": {
     "web": {
@@ -14,24 +14,24 @@
       "strategy": "reload"
     },
     "windows": {
-      "url": "https://aka.doubaocdn.com/s/Ua39t9B6Tx",
-      "filename": "智学图谱-Windows-1.11.1.exe",
-      "size": 74601161,
-      "sha256": "6cad01db8353481850e26f4fe64f7bd18426e9b3d90c0b48bd34dd713908c0e8",
+      "url": "https://aka.doubaocdn.com/s/TYCXqTXwEI",
+      "filename": "智学图谱-Windows-1.11.2.exe",
+      "size": 74601525,
+      "sha256": "b85798e88b33e3191e5dba1e22a915bd4f2bbdfcc3a3777a5c6fdc3477e62c8a",
       "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
     },
     "android": {
-      "url": "https://aka.doubaocdn.com/s/0O7MLb0npv",
-      "filename": "智学图谱-华为平板-1.11.1.apk",
-      "size": 6452544,
-      "sha256": "7b643ce2c36f75d1efd597308b9b8d6813bbbd9cbe3b3d77acc41765b45dcd67",
+      "url": "https://aka.doubaocdn.com/s/a4uyQMitvp",
+      "filename": "智学图谱-华为平板-1.11.2.apk",
+      "size": 6452633,
+      "sha256": "05960dd65a1e6147498c8f1e10cc98e718699dce9f7b8a61bfba5317cfb1f38c",
       "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。"
     },
     "ios": {
-      "url": "https://aka.doubaocdn.com/s/pvoGxwmknI",
-      "filename": "智学图谱-iPhone-未签名-1.11.1.ipa",
-      "size": 4128091,
-      "sha256": "8fd8f50a8305d8d0bdaff67d8979e3b211b25aba4326f23485ba4960850d1946",
+      "url": "https://aka.doubaocdn.com/s/YmoI4EQVu7",
+      "filename": "智学图谱-iPhone-未签名-1.11.2.ipa",
+      "size": 4128035,
+      "sha256": "f854f976e9e1946ab831b5205f0487077d8a04f4a72f46f1dd67ecf2d361ddab",
       "install": "manual",
       "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。"
     }
