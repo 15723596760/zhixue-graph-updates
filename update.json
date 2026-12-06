@@ -1,6 +1,6 @@
 {
-  "version": "1.11.9",
-  "build": 25,
+  "version": "1.11.10",
+  "build": 26,
   "channel": "stable",
   "publishedAt": "2026-12-07",
   "notes": [
@@ -8,7 +8,7 @@
     "P2：提供打开系统设置入口，每 4 秒检测一次，从系统设置回到 App 自动复检；“记录家长已知晓”不再当作系统已开启",
     "P1（可选自建）：仓库新增零依赖家长端服务，支持家庭码配对、跨设备授权、SSE 实时提醒、离屏会话与审计；未公网部署，默认仍为本机模式",
     "边界：P2 只读状态，不能替用户打开系统未成年人模式，也不能读取抖音/小红书内部播放进度；网页、Windows、iOS 显示仅引导，不伪造状态",
-    "保留 1.11.7 的严格模式外链授权、家长时间规则、离屏会话记录，以及 1.11.6/1.11.5 的布局修复与设备适配"
+    "更新检查改为同时拉取三路清单并取最高版本，避免某一 CDN 缓存未刷新时漏掉新版本；保留 1.11.7 外链授权、时间规则与离屏会话记录"
   ],
   "platforms": {
     "web": {
@@ -16,24 +16,24 @@
       "strategy": "reload"
     },
     "windows": {
-      "url": "https://aka.doubaocdn.com/s/7vGLnCEWgf",
-      "filename": "智学图谱-1.11.9-Windows.exe",
-      "size": 74616309,
-      "sha256": "d11b8d4c8a7b4344e3e8ff1a07aae93dc88b8a2eb9507a0629e18f86440323a8",
+      "url": "https://aka.doubaocdn.com/s/DFa5ULEcWy",
+      "filename": "智学图谱-1.11.10-Windows.exe",
+      "size": 74618203,
+      "sha256": "d50eb944f6c0a55f48e50476899c771ffe71258561cd2f780dd4670c0fa5bb9b",
       "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
     },
     "android": {
-      "url": "https://aka.doubaocdn.com/s/Ldde2vNKa0",
-      "filename": "智学图谱-华为平板-1.11.9.apk",
-      "size": 6476097,
-      "sha256": "50c5e5fff6568a0214310a42eb5b2a151a2a7fcd81a0e419939b18c547b77f72",
+      "url": "https://aka.doubaocdn.com/s/oRPZ21zETo",
+      "filename": "智学图谱-华为平板-1.11.10.apk",
+      "size": 6476294,
+      "sha256": "fc256ea31782e71bfe58d55718ea12e5e59dce381f6c763960805ede72c4a416",
       "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。Android 原生 App 才能读取系统未成年人模式状态。"
     },
     "ios": {
-      "url": "https://aka.doubaocdn.com/s/s5b8ZQwpVy",
-      "filename": "智学图谱-iPhone-未签名-1.11.9.ipa",
-      "size": 4153530,
-      "sha256": "1d8af55f7d54b54d4a981196f0d2004a982191f4383dfc6c2350b8256a4c2818",
+      "url": "https://aka.doubaocdn.com/s/7rVAbsDSCM",
+      "filename": "智学图谱-iPhone-未签名-1.11.10.ipa",
+      "size": 4153602,
+      "sha256": "4131b0f2896cde8f41c132077533ab7081c573f854e479922947366ead6835c5",
       "install": "manual",
       "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。iOS 不参与 P2 系统未成年人模式检测。"
     }
