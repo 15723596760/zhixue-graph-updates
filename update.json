@@ -1,12 +1,12 @@
 {
-  "version": "1.11.3",
-  "build": 19,
+  "version": "1.11.4",
+  "build": 20,
   "channel": "stable",
   "publishedAt": "2026-12-06",
   "notes": [
-    "手机端登录后默认展开左侧“工作台”，学生、家长、教师、管理员均按各自权限显示栏目，可收起后再次打开",
-    "保留 1.11.2 的四角色工作台入口、1.11.1 系统原生字体和账号登录能力",
-    "角色权限与页面内容不变"
+    "所有角色新增“切换账号”入口：身份弹窗和设置页都能退出当前账号，返回登录页登录其他账号",
+    "角色权限按新登录账号生效；管理员仍可在当前登录内预览其他角色",
+    "保留 1.11.3 手机端左侧工作台默认展开与 1.11.1 系统原生字体"
   ],
   "platforms": {
     "web": {
@@ -14,24 +14,24 @@
       "strategy": "reload"
     },
     "windows": {
-      "url": "https://aka.doubaocdn.com/s/gRaftjV95g",
-      "filename": "智学图谱-Windows-1.11.3.exe",
-      "size": 74601401,
-      "sha256": "f5e4669f5dbf13e76701d6f5756d91c98ea1766778c05a4a0bde081a66d06a13",
+      "url": "https://aka.doubaocdn.com/s/0aZtecKSHV",
+      "filename": "智学图谱-Windows-1.11.4.exe",
+      "size": 74602761,
+      "sha256": "88c561797f8ba73b90feff37012a4f46c7205c14adf606f0e9550c4e6919a836",
       "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
     },
     "android": {
-      "url": "https://aka.doubaocdn.com/s/Gh8fcGG8f2",
-      "filename": "智学图谱-华为平板-1.11.3.apk",
-      "size": 6452704,
-      "sha256": "1295a277ac6b2f3247550e22b1a4da1b3b541b7c4d9e13af04e28300af46cf55",
+      "url": "https://aka.doubaocdn.com/s/zQeSxnRqoG",
+      "filename": "智学图谱-华为平板-1.11.4.apk",
+      "size": 6452809,
+      "sha256": "766fcab7083cb40e08191c64ecf1e9a110cfc7e0f1014b3f51f7bca7c3b7dbd3",
       "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。"
     },
     "ios": {
-      "url": "https://aka.doubaocdn.com/s/yqcau8RD5p",
-      "filename": "智学图谱-iPhone-未签名-1.11.3.ipa",
-      "size": 4128121,
-      "sha256": "289007f1ed7dfd3a13f1b2bab21ae01eaedaf869dcd2edf64f3f0a9e39cceed6",
+      "url": "https://aka.doubaocdn.com/s/fVjt9p4f5X",
+      "filename": "智学图谱-iPhone-未签名-1.11.4.ipa",
+      "size": 4119380,
+      "sha256": "fa082ff9579f4ff71e515893df81c13452af4dacaa31c625e59157b482d58211",
       "install": "manual",
       "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。"
     }
