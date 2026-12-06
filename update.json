@@ -1,15 +1,14 @@
 {
-  "version": "1.11.7",
-  "build": 23,
+  "version": "1.11.9",
+  "build": 25,
   "channel": "stable",
   "publishedAt": "2026-12-07",
   "notes": [
-    "新增家长管控：严格模式下学生打开抖音/小红书外链前需家长授权，且一次授权只放行一次",
-    "家长可修改授权有效期、单次外链上限、当日累计上限、免打扰时段、每日总时长目标和提醒阈值，规则按孩子独立保存",
-    "记录学生离开学习 App 的时长，在家长端汇总今日外链、待授权请求、会话明细和超限/免打扰提醒",
-    "家长拒绝后学生端提供本课微课、同类练习、错题订正等应用内替代内容",
-    "新增系统学习模式引导：小米/Android 未成年人模式、HarmonyOS 健康使用设备、iOS 屏幕使用时间",
-    "保留 1.11.6 的双击/切换栏目恢复 100%，以及 1.11.5 的 iPhone 16 与华为平板适配"
+    "P2：Android 原生 App 读取系统未成年人模式真实状态（Settings.Secure.minors_mode*），家长管控页显示系统已开启/未开启/设备不支持/仅引导",
+    "P2：提供打开系统设置入口，每 4 秒检测一次，从系统设置回到 App 自动复检；“记录家长已知晓”不再当作系统已开启",
+    "P1（可选自建）：仓库新增零依赖家长端服务，支持家庭码配对、跨设备授权、SSE 实时提醒、离屏会话与审计；未公网部署，默认仍为本机模式",
+    "边界：P2 只读状态，不能替用户打开系统未成年人模式，也不能读取抖音/小红书内部播放进度；网页、Windows、iOS 显示仅引导，不伪造状态",
+    "保留 1.11.7 的严格模式外链授权、家长时间规则、离屏会话记录，以及 1.11.6/1.11.5 的布局修复与设备适配"
   ],
   "platforms": {
     "web": {
@@ -17,26 +16,26 @@
       "strategy": "reload"
     },
     "windows": {
-      "url": "https://aka.doubaocdn.com/s/vDkT9E9UW1",
-      "filename": "智学图谱-1.11.7-Windows.exe",
-      "size": 74610921,
-      "sha256": "d837a2b04f50b86201259171a52f4bcc1190292337e216d09fefc0f3d9fdc8ce",
+      "url": "https://aka.doubaocdn.com/s/7vGLnCEWgf",
+      "filename": "智学图谱-1.11.9-Windows.exe",
+      "size": 74616309,
+      "sha256": "d11b8d4c8a7b4344e3e8ff1a07aae93dc88b8a2eb9507a0629e18f86440323a8",
       "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
     },
     "android": {
-      "url": "https://aka.doubaocdn.com/s/svMEOEUFSv",
-      "filename": "智学图谱-华为平板-1.11.7.apk",
-      "size": 6467319,
-      "sha256": "48b6f32616b1c8655dc813ab6b0216cd64716277a35a856297b652fb41d06422",
-      "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。"
+      "url": "https://aka.doubaocdn.com/s/Ldde2vNKa0",
+      "filename": "智学图谱-华为平板-1.11.9.apk",
+      "size": 6476097,
+      "sha256": "50c5e5fff6568a0214310a42eb5b2a151a2a7fcd81a0e419939b18c547b77f72",
+      "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。Android 原生 App 才能读取系统未成年人模式状态。"
     },
     "ios": {
-      "url": "https://aka.doubaocdn.com/s/ghSpiWWGdK",
-      "filename": "智学图谱-iPhone-未签名-1.11.7.ipa",
-      "size": 4145899,
-      "sha256": "5b98cf90fffafc8a552cb17014f0fee7195426bac5656cbe6882e78baa92869f",
+      "url": "https://aka.doubaocdn.com/s/s5b8ZQwpVy",
+      "filename": "智学图谱-iPhone-未签名-1.11.9.ipa",
+      "size": 4153530,
+      "sha256": "1d8af55f7d54b54d4a981196f0d2004a982191f4383dfc6c2350b8256a4c2818",
       "install": "manual",
-      "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。"
+      "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。iOS 不参与 P2 系统未成年人模式检测。"
     }
   }
 }
