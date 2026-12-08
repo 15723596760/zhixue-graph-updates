@@ -1,14 +1,14 @@
 {
-  "version": "1.11.12",
-  "build": 28,
+  "version": "1.11.13",
+  "build": 29,
   "channel": "stable",
   "publishedAt": "2026-12-08",
   "notes": [
-    "教师端「角色人员」新增批量导入：学生、家长、教师三类分开导入，CSV 上传或从 Excel 复制表格粘贴都可以",
-    "先解析预览再写入；逐行提示可导入、已存在、需修正，重复人员可选择跳过或更新已有",
-    "学生导入后同步到班级名册，新班级自动加入「我的班级」；家长可绑定多个子女；教师工号留空自动生成 T- 账号",
+    "教师端「角色人员」批量导入学生、家长、教师：CSV 上传或从 Excel 复制表格粘贴，先预览校验再写入",
+    "手机/平板预览改为纵向卡片，姓名、账号、班级或子女、状态一屏可见；重复人员可选跳过或更新已有",
+    "学生导入后同步班级名册，新班级自动加入「我的班级」；家长可绑定多个子女；教师工号留空自动生成 T- 账号",
     "默认密码 123456；账号前缀、手机号冲突、模板示例行都会在校验阶段拦截",
-    "保留 1.11.11 的教师课程中心六大学科 72 册目录，以及 P1/P2 家长管控、外链授权、时间规则与系统未成年人模式检测"
+    "保留 1.11.11 教师课程中心六大学科 72 册目录，以及 P1/P2 家长管控、外链授权、时间规则与系统未成年人模式检测"
   ],
   "platforms": {
     "web": {
@@ -16,24 +16,24 @@
       "strategy": "reload"
     },
     "windows": {
-      "url": "https://aka.doubaocdn.com/s/gjuZhGnDod",
-      "filename": "智学图谱-1.11.12-Windows.exe",
-      "size": 74627953,
-      "sha256": "c3ffce53d8069c7ed0d7418f99c950b4bc0509ed3eed4e9fa2709d72b0733b78",
+      "url": "https://aka.doubaocdn.com/s/ADfrACPWGF",
+      "filename": "智学图谱-1.11.13-Windows.exe",
+      "size": 74630989,
+      "sha256": "6760f2e0065246bd403cefc6f234c7939d2a8689bdc75999bb6f40bfeae4dedc",
       "note": "下载完成后会替换当前便携版 EXE 并自动重启；未签名程序可能触发 Windows SmartScreen。"
     },
     "android": {
-      "url": "https://aka.doubaocdn.com/s/sarjxj2ya1",
-      "filename": "智学图谱-华为平板-1.11.12.apk",
-      "size": 6490891,
-      "sha256": "0d4e2c0babc956abd2dd7a19c0c6ab773ee17a21a2815311137bfe7e02b0421f",
+      "url": "https://aka.doubaocdn.com/s/52sd2UapzF",
+      "filename": "智学图谱-华为平板-1.11.13.apk",
+      "size": 6491012,
+      "sha256": "fd03a820d36517505821fc679d8d889e177eddde1ec55a56688cb11f5be8dd13",
       "note": "下载完成后打开系统安装器；首次需要允许“安装未知应用”。Android 原生 App 才能读取系统未成年人模式状态。"
     },
     "ios": {
-      "url": "https://aka.doubaocdn.com/s/4bXpiKJuCj",
-      "filename": "智学图谱-iPhone-未签名-1.11.12.ipa",
-      "size": 4168122,
-      "sha256": "37cc5a85c2e05594bbcf6cbf0a4b5723dbb9dcf76e2c0f7d9d8dbebff2fd3350",
+      "url": "https://aka.doubaocdn.com/s/WdsnpgwCUV",
+      "filename": "智学图谱-iPhone-未签名-1.11.13.ipa",
+      "size": 4168247,
+      "sha256": "9a16f677d16621180b13ad4ae44f198ea5d757f634bfbbf5575ccc29e3aa61a6",
       "install": "manual",
       "note": "iOS 不允许应用内安装 IPA；未签名测试包需用 AltStore 或 Xcode 重签后覆盖安装。iOS 不参与 P2 系统未成年人模式检测。"
     }
